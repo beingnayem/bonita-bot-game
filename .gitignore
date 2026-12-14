@@ -21,10 +21,10 @@ dist/
 build/
 
 # Local runtime analytics database (keep predator_brain.npz if desired)
-data/*.db
-data/*.db-journal
-data/*.db-wal
-data/*.db-shm
+# data/*.db
+# data/*.db-journal
+# data/*.db-wal
+# data/*.db-shm
 
 # Editor & OS files
 .vscode/
